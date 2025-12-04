@@ -1,0 +1,7 @@
+{
+  "name": "U-Speak Future",
+  "description": "A futuristic 3D English conversation partner using Gemini Live API with 100+ scenarios.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
